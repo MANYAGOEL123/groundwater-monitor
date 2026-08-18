@@ -1,0 +1,632 @@
+{
+  "Rajasthan": {
+    "region_avg_level": 21.47,
+    "region_std_level": 18.92,
+    "stations": [
+      {
+        "station_name": "Majhi Renwal Pz",
+        "latitude": 26.69056,
+        "longitude": 75.67556,
+        "avg_level": 24.26
+      },
+      {
+        "station_name": "PADAMPURA",
+        "latitude": 29.275,
+        "longitude": 73.775,
+        "avg_level": 1.23
+      },
+      {
+        "station_name": "Bhikampur Shallow",
+        "latitude": 27.76222,
+        "longitude": 72.16389,
+        "avg_level": 16.38
+      },
+      {
+        "station_name": "RAMTHALA",
+        "latitude": 25.86389,
+        "longitude": 75.28056,
+        "avg_level": 1.52
+      },
+      {
+        "station_name": "SARDARPURA",
+        "latitude": 29.28333,
+        "longitude": 74.17083,
+        "avg_level": 12.27
+      },
+      {
+        "station_name": "KUSHTALA",
+        "latitude": 25.96667,
+        "longitude": 76.26667,
+        "avg_level": 6.46
+      },
+      {
+        "station_name": "CHHATARGARH",
+        "latitude": 28.66667,
+        "longitude": 73.13333,
+        "avg_level": 30.3
+      },
+      {
+        "station_name": "KANABA",
+        "latitude": 23.81667,
+        "longitude": 73.56667,
+        "avg_level": 3.26
+      },
+      {
+        "station_name": "Choru",
+        "latitude": 26.5925,
+        "longitude": 75.45,
+        "avg_level": 8.5
+      },
+      {
+        "station_name": "MANGROL",
+        "latitude": 25.325,
+        "longitude": 76.5125,
+        "avg_level": 4.07
+      },
+      {
+        "station_name": "SURATGARH",
+        "latitude": 29.46667,
+        "longitude": 73.93333,
+        "avg_level": 9.0
+      },
+      {
+        "station_name": "BONALI",
+        "latitude": 26.35417,
+        "longitude": 76.25417,
+        "avg_level": 3.5
+      },
+      {
+        "station_name": "TARAGARH",
+        "latitude": 25.88333,
+        "longitude": 74.15,
+        "avg_level": 1.77
+      },
+      {
+        "station_name": "GAINTA",
+        "latitude": 25.57583,
+        "longitude": 76.31,
+        "avg_level": 21.42
+      },
+      {
+        "station_name": "OSIAN2",
+        "latitude": 26.725,
+        "longitude": 72.91667,
+        "avg_level": 9.23
+      },
+      {
+        "station_name": "Hanumangarh Rau",
+        "latitude": 29.61667,
+        "longitude": 74.28333,
+        "avg_level": 23.43
+      },
+      {
+        "station_name": "GUNDOJ",
+        "latitude": 25.60833,
+        "longitude": 73.3125,
+        "avg_level": 4.18
+      },
+      {
+        "station_name": "CAZRI",
+        "latitude": 26.26667,
+        "longitude": 73.0,
+        "avg_level": 21.63
+      },
+      {
+        "station_name": "Taswaria Khurd",
+        "latitude": 25.56111,
+        "longitude": 74.8,
+        "avg_level": 7.81
+      },
+      {
+        "station_name": "GADI SWAIRAM",
+        "latitude": 27.20833,
+        "longitude": 76.79167,
+        "avg_level": 12.47
+      }
+    ]
+  },
+  "Bihar": {
+    "region_avg_level": 3.7,
+    "region_std_level": 2.27,
+    "stations": [
+      {
+        "station_name": "Khochariwan",
+        "latitude": 25.52306,
+        "longitude": 84.27361,
+        "avg_level": 4.47
+      },
+      {
+        "station_name": "Chausa",
+        "latitude": 25.5,
+        "longitude": 83.90833,
+        "avg_level": 1.58
+      },
+      {
+        "station_name": "Nawada1",
+        "latitude": 26.64611,
+        "longitude": 84.89194,
+        "avg_level": 5.01
+      },
+      {
+        "station_name": "Tarar OW",
+        "latitude": 25.15167,
+        "longitude": 87.16083,
+        "avg_level": 16.27
+      },
+      {
+        "station_name": "Hilsa",
+        "latitude": 25.30417,
+        "longitude": 85.2875,
+        "avg_level": 3.21
+      },
+      {
+        "station_name": "Kinjer",
+        "latitude": 25.2125,
+        "longitude": 84.82917,
+        "avg_level": 5.92
+      },
+      {
+        "station_name": "Jiwachhapur",
+        "latitude": 26.02972,
+        "longitude": 86.73556,
+        "avg_level": 3.46
+      },
+      {
+        "station_name": "Dhobi Tola_Goh",
+        "latitude": 24.98389,
+        "longitude": 84.64722,
+        "avg_level": 3.73
+      },
+      {
+        "station_name": "Raghunath Khap",
+        "latitude": 24.68361,
+        "longitude": 84.76667,
+        "avg_level": 2.85
+      },
+      {
+        "station_name": "Batia1",
+        "latitude": 24.63639,
+        "longitude": 86.36278,
+        "avg_level": 13.36
+      },
+      {
+        "station_name": "Barsoni",
+        "latitude": 25.80333,
+        "longitude": 87.58333,
+        "avg_level": 3.56
+      },
+      {
+        "station_name": "Harna",
+        "latitude": 24.75917,
+        "longitude": 86.40167,
+        "avg_level": 4.79
+      },
+      {
+        "station_name": "Kharakuti",
+        "latitude": 25.885,
+        "longitude": 86.63222,
+        "avg_level": 3.49
+      },
+      {
+        "station_name": "Etwarpur",
+        "latitude": 25.575,
+        "longitude": 85.12639,
+        "avg_level": 2.84
+      },
+      {
+        "station_name": "Dulhin Bazar",
+        "latitude": 25.37806,
+        "longitude": 84.86278,
+        "avg_level": 3.6
+      },
+      {
+        "station_name": "Banke Bazar",
+        "latitude": 24.51694,
+        "longitude": 84.66667,
+        "avg_level": 3.85
+      },
+      {
+        "station_name": "Bali Pakar",
+        "latitude": 25.33333,
+        "longitude": 84.82667,
+        "avg_level": 2.23
+      },
+      {
+        "station_name": "Shishwania",
+        "latitude": 27.00056,
+        "longitude": 84.36472,
+        "avg_level": 3.37
+      },
+      {
+        "station_name": "Jamui",
+        "latitude": 24.92667,
+        "longitude": 86.15694,
+        "avg_level": 9.32
+      },
+      {
+        "station_name": "Chandramanita",
+        "latitude": 24.71806,
+        "longitude": 86.53417,
+        "avg_level": 3.87
+      }
+    ]
+  },
+  "Punjab": {
+    "region_avg_level": 16.83,
+    "region_std_level": 13.5,
+    "stations": [
+      {
+        "station_name": "Bannawala",
+        "latitude": 30.28194,
+        "longitude": 74.02778,
+        "avg_level": 1.8
+      },
+      {
+        "station_name": "Sherian",
+        "latitude": 30.9375,
+        "longitude": 76.24444,
+        "avg_level": 3.88
+      },
+      {
+        "station_name": "Chogawan-Pz",
+        "latitude": 30.83583,
+        "longitude": 75.26889,
+        "avg_level": 37.16
+      },
+      {
+        "station_name": "Khuiansarwar",
+        "latitude": 30.11667,
+        "longitude": 74.06667,
+        "avg_level": 2.07
+      },
+      {
+        "station_name": "Bhojowali-Pz",
+        "latitude": 30.33778,
+        "longitude": 75.92472,
+        "avg_level": 40.45
+      },
+      {
+        "station_name": "Samaspur-Pz",
+        "latitude": 30.35806,
+        "longitude": 76.48333,
+        "avg_level": 39.47
+      },
+      {
+        "station_name": "Raipur Dhaba-Pz",
+        "latitude": 31.11667,
+        "longitude": 76.00556,
+        "avg_level": 19.45
+      },
+      {
+        "station_name": "Kalsia Kalan",
+        "latitude": 31.27778,
+        "longitude": 74.7,
+        "avg_level": 19.28
+      },
+      {
+        "station_name": "Lalan1",
+        "latitude": 30.85,
+        "longitude": 76.075,
+        "avg_level": 9.12
+      },
+      {
+        "station_name": "Khunde Halal-Pz",
+        "latitude": 30.36417,
+        "longitude": 74.40333,
+        "avg_level": 1.39
+      },
+      {
+        "station_name": "Chola Sahib-Pz",
+        "latitude": 31.25,
+        "longitude": 74.84167,
+        "avg_level": 22.43
+      },
+      {
+        "station_name": "Allawalpur",
+        "latitude": 31.42917,
+        "longitude": 75.66389,
+        "avg_level": 5.24
+      },
+      {
+        "station_name": "Sunam-Pz",
+        "latitude": 30.12333,
+        "longitude": 75.81472,
+        "avg_level": 38.54
+      },
+      {
+        "station_name": "Gharotakalan",
+        "latitude": 32.15,
+        "longitude": 75.57222,
+        "avg_level": 8.44
+      },
+      {
+        "station_name": "Pandoritalab",
+        "latitude": 32.05278,
+        "longitude": 75.5125,
+        "avg_level": 2.25
+      },
+      {
+        "station_name": "Gopalpur 2(s)",
+        "latitude": 30.7375,
+        "longitude": 75.84167,
+        "avg_level": 19.51
+      },
+      {
+        "station_name": "Fatehgarh Sahib-Pz",
+        "latitude": 30.66667,
+        "longitude": 76.34583,
+        "avg_level": 15.02
+      },
+      {
+        "station_name": "Hargobindpur1",
+        "latitude": 31.69167,
+        "longitude": 75.475,
+        "avg_level": 19.69
+      },
+      {
+        "station_name": "Chunni Kalan",
+        "latitude": 30.71528,
+        "longitude": 76.49361,
+        "avg_level": 13.58
+      },
+      {
+        "station_name": "Phulla",
+        "latitude": 30.29722,
+        "longitude": 75.1125,
+        "avg_level": 24.16
+      }
+    ]
+  },
+  "Maharashtra": {
+    "region_avg_level": 5.47,
+    "region_std_level": 4.44,
+    "stations": [
+      {
+        "station_name": "Nishanpada",
+        "latitude": 19.45556,
+        "longitude": 73.53333,
+        "avg_level": 2.14
+      },
+      {
+        "station_name": "Dhad",
+        "latitude": 20.4,
+        "longitude": 76.0,
+        "avg_level": 3.6
+      },
+      {
+        "station_name": "Sategaon-Sakaritola",
+        "latitude": 21.27,
+        "longitude": 80.45,
+        "avg_level": 3.68
+      },
+      {
+        "station_name": "Osmanabad-1",
+        "latitude": 18.18,
+        "longitude": 76.04528,
+        "avg_level": 9.63
+      },
+      {
+        "station_name": "Telgaon",
+        "latitude": 18.98333,
+        "longitude": 76.18333,
+        "avg_level": 2.71
+      },
+      {
+        "station_name": "Pimplas(Rama che)2",
+        "latitude": 20.06667,
+        "longitude": 74.04583,
+        "avg_level": 4.4
+      },
+      {
+        "station_name": "Washi",
+        "latitude": 16.64028,
+        "longitude": 74.17917,
+        "avg_level": 2.6
+      },
+      {
+        "station_name": "Vadala Bhairoba",
+        "latitude": 19.43333,
+        "longitude": 74.9,
+        "avg_level": 4.15
+      },
+      {
+        "station_name": "Amangaon",
+        "latitude": 19.31639,
+        "longitude": 73.15889,
+        "avg_level": 3.21
+      },
+      {
+        "station_name": "Kalamnuri-1 (Morwadi)",
+        "latitude": 19.66667,
+        "longitude": 77.31667,
+        "avg_level": 4.82
+      },
+      {
+        "station_name": "Katolwadi (Mulgaon)",
+        "latitude": 19.16389,
+        "longitude": 73.30278,
+        "avg_level": 1.97
+      },
+      {
+        "station_name": "Varti",
+        "latitude": 21.23333,
+        "longitude": 79.64667,
+        "avg_level": 2.55
+      },
+      {
+        "station_name": "Jarida",
+        "latitude": 21.63417,
+        "longitude": 77.48222,
+        "avg_level": 2.1
+      },
+      {
+        "station_name": "Jivati",
+        "latitude": 19.60889,
+        "longitude": 79.06611,
+        "avg_level": 3.82
+      },
+      {
+        "station_name": "Saoner-1",
+        "latitude": 21.38972,
+        "longitude": 78.94056,
+        "avg_level": 7.1
+      },
+      {
+        "station_name": "Wakwad",
+        "latitude": 18.51778,
+        "longitude": 75.69583,
+        "avg_level": 3.74
+      },
+      {
+        "station_name": "Kalamb",
+        "latitude": 20.45,
+        "longitude": 78.33333,
+        "avg_level": 7.3
+      },
+      {
+        "station_name": "Sogras",
+        "latitude": 20.3,
+        "longitude": 74.11667,
+        "avg_level": 3.79
+      },
+      {
+        "station_name": "Deoni",
+        "latitude": 18.26667,
+        "longitude": 77.08333,
+        "avg_level": 2.31
+      },
+      {
+        "station_name": "Shendurni",
+        "latitude": 20.65,
+        "longitude": 75.60417,
+        "avg_level": 4.22
+      }
+    ]
+  },
+  "Tamil Nadu": {
+    "region_avg_level": 10.06,
+    "region_std_level": 13.76,
+    "stations": [
+      {
+        "station_name": "Keerannur1",
+        "latitude": 10.575,
+        "longitude": 78.79167,
+        "avg_level": 3.45
+      },
+      {
+        "station_name": "Mahabalipuram",
+        "latitude": 12.625,
+        "longitude": 80.19167,
+        "avg_level": 3.07
+      },
+      {
+        "station_name": "T.Ramanathapuram",
+        "latitude": 9.8325,
+        "longitude": 77.71667,
+        "avg_level": 7.0
+      },
+      {
+        "station_name": "Talli",
+        "latitude": 12.57917,
+        "longitude": 77.65833,
+        "avg_level": 8.75
+      },
+      {
+        "station_name": "Kavundapadi1",
+        "latitude": 11.42222,
+        "longitude": 77.55833,
+        "avg_level": 5.13
+      },
+      {
+        "station_name": "Nallurgaundanpalayam",
+        "latitude": 11.26667,
+        "longitude": 77.975,
+        "avg_level": 7.1
+      },
+      {
+        "station_name": "Elachipalayam1",
+        "latitude": 11.38472,
+        "longitude": 78.0125,
+        "avg_level": 12.82
+      },
+      {
+        "station_name": "Muttur1",
+        "latitude": 11.04167,
+        "longitude": 77.73333,
+        "avg_level": 6.29
+      },
+      {
+        "station_name": "Puduchataram",
+        "latitude": 10.85417,
+        "longitude": 78.95167,
+        "avg_level": 1.82
+      },
+      {
+        "station_name": "Vasudevanallur1",
+        "latitude": 9.24167,
+        "longitude": 77.40833,
+        "avg_level": 6.6
+      },
+      {
+        "station_name": "Palligonda",
+        "latitude": 12.9,
+        "longitude": 78.94583,
+        "avg_level": 8.52
+      },
+      {
+        "station_name": "Kaveripatnam",
+        "latitude": 12.4125,
+        "longitude": 78.22917,
+        "avg_level": 4.04
+      },
+      {
+        "station_name": "Adanakottai",
+        "latitude": 10.53056,
+        "longitude": 78.96667,
+        "avg_level": 4.38
+      },
+      {
+        "station_name": "Chennimalai2",
+        "latitude": 11.1625,
+        "longitude": 77.59722,
+        "avg_level": 5.91
+      },
+      {
+        "station_name": "Vaiyampatty",
+        "latitude": 10.55,
+        "longitude": 78.3,
+        "avg_level": 3.1
+      },
+      {
+        "station_name": "Anusonai",
+        "latitude": 12.56667,
+        "longitude": 77.9,
+        "avg_level": 1.31
+      },
+      {
+        "station_name": "Mullikulam",
+        "latitude": 9.49861,
+        "longitude": 77.7,
+        "avg_level": 14.61
+      },
+      {
+        "station_name": "Pattarperumpudr",
+        "latitude": 13.15417,
+        "longitude": 79.82917,
+        "avg_level": 3.95
+      },
+      {
+        "station_name": "Muthupettai",
+        "latitude": 9.85694,
+        "longitude": 78.48333,
+        "avg_level": 13.0
+      },
+      {
+        "station_name": "Sarkar samakulam",
+        "latitude": 11.13333,
+        "longitude": 77.03333,
+        "avg_level": 12.27
+      }
+    ]
+  }
+}
