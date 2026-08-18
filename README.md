@@ -135,7 +135,7 @@ python analysis/build_baselines.py /path/to/cgwb-changes-in-depth-to-water-level
 ```
 
 ## What's deliberately out of scope (and good "what I'd do next" answers)
-- No horizontal scaling / message queue (Kafka, SQS) — fine for 50 simulated devices, would matter at 14,000 real ones
+- No horizontal scaling / message queue (Kafka, SQS) — fine for 100 simulated devices, would matter at 14,000 real ones
 - No rate limiting or per-device auth (single shared API key) — real deployment would need per-device credentials
 - No user accounts/roles on the dashboard — anyone with the URL can view it
 - SMTP alerting is basic — no retry/backoff, no digest batching for high-alert periods
