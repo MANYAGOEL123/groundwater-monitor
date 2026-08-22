@@ -6,8 +6,8 @@ from app.timeutils import utcnow
 class Device(Base):
     __tablename__ = "devices"
     id = Column(Integer, primary_key=True)
-    device_code = Column(String, unique=True, index=True, nullable=False)
-    region = Column(String, index=True)
+    device_code = Column(String(100), unique=True, index=True, nullable=False)
+    region = Column(String(100), index=True)
     latitude = Column(Float)
     longitude = Column(Float)
     installed_at = Column(DateTime, default=utcnow)
@@ -27,9 +27,9 @@ class Alert(Base):
     __tablename__ = "alerts"
     id = Column(Integer, primary_key=True)
     device_id = Column(Integer, ForeignKey("devices.id"), index=True, nullable=False)
-    alert_type = Column(String, index=True, nullable=False)
-    message = Column(String, nullable=False)
-    severity = Column(String, default="medium")
+    alert_type = Column(String(50), index=True, nullable=False)
+    message = Column(String(500), nullable=False)
+    severity = Column(String(20), default="medium")
     created_at = Column(DateTime, default=utcnow, index=True)
     resolved = Column(Boolean, default=False)
     device = relationship("Device", back_populates="alerts")
